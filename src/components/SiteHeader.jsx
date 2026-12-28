@@ -9,9 +9,11 @@ export default function SiteHeader() {
           🎬 {siteConfig.name}
         </Link>
         <nav className="flex gap-4 text-sm">
-          <Link href="/" className="hover:underline">
-            Home
-          </Link>
+          {siteConfig.links.map((link) => (
+            <Link key={link.href} href={link.href} className="hover:underline">
+              {link.label}
+            </Link>
+          ))}
         </nav>
       </div>
     </header>
