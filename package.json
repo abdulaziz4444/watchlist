@@ -5,8 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "next start",  
+    "lint": "eslint",
+    "test:api": "postman collection run postman/watchlist.postman_collection.json -e postman/watchlist-local.postman_environment.json"
   },
   "dependencies": {
     "mongoose": "^9.13.7",
@@ -21,6 +22,7 @@
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "postman-cli": "^1.104.0",
     "tailwindcss": "4.3.3"
   }
 }
